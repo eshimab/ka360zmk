@@ -928,19 +928,19 @@
         mcKpadSlashDate: mcKpadSlashDate {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&macro_tap>, <&kp N1 &kp N2 &kp SLASH &kp N2>;
+            bindings = <&macro_tap>, <&kp N0 &kp N1 &kp SLASH &kp N0>;
         };
 
         mcDateDotEnd: mcKpadDotDate {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&macro_tap>, <&kp DOT &kp N2 &kp N6>;
+            bindings = <&macro_tap>, <&kp DOT &kp N2 &kp N7>;
         };
 
         mcDateSlashEnd: mcDateSlashEnd {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&macro_tap>, <&kp SLASH &kp N2 &kp N6>;
+            bindings = <&macro_tap>, <&kp SLASH &kp N2 &kp N7>;
 
             label = "MCDATESLASHEND";
         };
@@ -950,7 +950,7 @@
             #binding-cells = <0>;
             bindings =
                 <&macro_tap>,
-                <&kp SLASH &kp N2 &kp N6 &kp SPACE &kp MINUS &kp SPACE &tog 4>;
+                <&kp SLASH &kp N2 &kp N7 &kp SPACE &kp MINUS &kp SPACE &tog 4>;
 
             label = "MCSLASHDATEDASH";
         };
