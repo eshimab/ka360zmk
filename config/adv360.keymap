@@ -43,7 +43,7 @@
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
-            bindings = <&tog 3>, <&skl LSHIFT>;
+            bindings = <&tog 4>, <&skl LSHIFT>;
         };
 
         htSkKpV62: htSkKpV62 {
@@ -148,14 +148,14 @@
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
             mods = <(MOD_RCTL|MOD_RGUI|MOD_RALT)>;
-            bindings = <&mo 5>, <&skl RSHFT>;
+            bindings = <&mo 6>, <&skl RSHFT>;
         };
 
         v74tap: v74tap {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
             mods = <(MOD_RCTL|MOD_RGUI|MOD_RALT)>;
-            bindings = <&tog 3>, <&skl RSHFT>;
+            bindings = <&tog 4>, <&skl RSHFT>;
         };
 
         sec_number_row_begins_here: sec_number_row_begins_here {
@@ -539,14 +539,14 @@
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
             tapping-term-ms = <225>;
-            bindings = <&mcTgLyrKp 4 F2>, <&mcTgLyrKp 4 DEL>;
+            bindings = <&mcTgLyrKp 5 F2>, <&mcTgLyrKp 5 DEL>;
         };
 
         capsTdLyrF2Del: capsTdLyrF2Del {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
             tapping-term-ms = <225>;
-            bindings = <&mcTgLyrKp 3 F2>, <&mcTgLyrKp 3 DEL>;
+            bindings = <&mcTgLyrKp 4 F2>, <&mcTgLyrKp 4 DEL>;
         };
 
         toOfcHtF2Del: toOfcHtF2Del {
@@ -577,7 +577,7 @@
 
         c09: c09 {
             compatible = "zmk,behavior-mod-morph";
-            bindings = <&kp N7>, <&mcTgLyrKp 3 RPAR>;
+            bindings = <&kp N7>, <&mcTgLyrKp 4 RPAR>;
 
             #binding-cells = <0>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
@@ -585,7 +585,7 @@
 
         c01: c01 {
             compatible = "zmk,behavior-mod-morph";
-            bindings = <&kp N1>, <&mcTgLyrKp 3 EXCL>;
+            bindings = <&kp N1>, <&mcTgLyrKp 4 EXCL>;
 
             #binding-cells = <0>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
@@ -593,7 +593,7 @@
 
         c02: c02 {
             compatible = "zmk,behavior-mod-morph";
-            bindings = <&kp N2>, <&mcTgLyrKp 3 EQUAL>;
+            bindings = <&kp N2>, <&mcTgLyrKp 4 EQUAL>;
 
             #binding-cells = <0>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
@@ -601,7 +601,7 @@
 
         c03: c03 {
             compatible = "zmk,behavior-mod-morph";
-            bindings = <&kp N3>, <&mcTgLyrKp 3 LBRC>;
+            bindings = <&kp N3>, <&mcTgLyrKp 4 LBRC>;
 
             #binding-cells = <0>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
@@ -609,7 +609,7 @@
 
         c04: c04 {
             compatible = "zmk,behavior-mod-morph";
-            bindings = <&kp N4>, <&mcTgLyrKp 3 LPAR>;
+            bindings = <&kp N4>, <&mcTgLyrKp 4 LPAR>;
 
             #binding-cells = <0>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
@@ -617,7 +617,7 @@
 
         c05: c05 {
             compatible = "zmk,behavior-mod-morph";
-            bindings = <&kp N5>, <&mcTgLyrKp 3 LBKT>;
+            bindings = <&kp N5>, <&mcTgLyrKp 4 LBKT>;
 
             #binding-cells = <0>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
@@ -625,7 +625,7 @@
 
         c08: c08 {
             compatible = "zmk,behavior-mod-morph";
-            bindings = <&kp N6>, <&mcTgLyrKp 3 RBKT>;
+            bindings = <&kp N6>, <&mcTgLyrKp 4 RBKT>;
 
             #binding-cells = <0>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
@@ -633,7 +633,7 @@
 
         c10: c10 {
             compatible = "zmk,behavior-mod-morph";
-            bindings = <&kp N8>, <&mcTgLyrKp 3 RBRC>;
+            bindings = <&kp N8>, <&mcTgLyrKp 4 RBRC>;
 
             #binding-cells = <0>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
@@ -641,7 +641,7 @@
 
         c11: c11 {
             compatible = "zmk,behavior-mod-morph";
-            bindings = <&kp N9>, <&mcTgLyrKp 3 COLON>;
+            bindings = <&kp N9>, <&mcTgLyrKp 4 COLON>;
 
             #binding-cells = <0>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
@@ -649,7 +649,7 @@
 
         c12: c12 {
             compatible = "zmk,behavior-mod-morph";
-            bindings = <&kp N0>, <&mcTgLyrKp 3 N0>;
+            bindings = <&kp N0>, <&mcTgLyrKp 4 N0>;
 
             #binding-cells = <0>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
@@ -790,7 +790,7 @@
         mcTgKpadKpUndSkRS: mcTgKpadKpUndSkRS {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&macro_tap>, <&tog 4 &kp UNDER &skl RSHIFT>;
+            bindings = <&macro_tap>, <&tog 5 &kp UNDER &skl RSHIFT>;
         };
 
         mcTgTg: mcTgTg {
@@ -806,7 +806,7 @@
             #binding-cells = <1>;
             bindings =
                 <&macro_tap>,
-                <&tog 3 &macro_param_1to1 &skl MACRO_PLACEHOLDER>;
+                <&tog 4 &macro_param_1to1 &skl MACRO_PLACEHOLDER>;
         };
 
         mcTapTgCapsKp: mcTapTgCapsKp {
@@ -814,7 +814,7 @@
             #binding-cells = <1>;
             bindings =
                 <&macro_tap>,
-                <&tog 3 &macro_param_1to1 &kp MACRO_PLACEHOLDER>;
+                <&tog 4 &macro_param_1to1 &kp MACRO_PLACEHOLDER>;
         };
 
         mcHoldTgKpadSk: mcHoldTgKpadSk {
@@ -822,7 +822,7 @@
             #binding-cells = <1>;
             bindings =
                 <&macro_tap>,
-                <&tog 4 &macro_param_1to1 &skl MACRO_PLACEHOLDER>;
+                <&tog 5 &macro_param_1to1 &skl MACRO_PLACEHOLDER>;
         };
 
         mcTapTgKpadKp: mcTapTgKpadKp {
@@ -830,7 +830,7 @@
             #binding-cells = <1>;
             bindings =
                 <&macro_tap>,
-                <&tog 4 &macro_param_1to1 &kp MACRO_PLACEHOLDER>;
+                <&tog 5 &macro_param_1to1 &kp MACRO_PLACEHOLDER>;
         };
 
         mcHoldTgCapsMo: mcHoldTgCapsMo {
@@ -838,7 +838,7 @@
             #binding-cells = <1>;
             bindings =
                 <&macro_tap>,
-                <&tog 3 &macro_param_1to1 &mo MACRO_PLACEHOLDER>;
+                <&tog 4 &macro_param_1to1 &mo MACRO_PLACEHOLDER>;
         };
 
         mcHoldTgKpadMo: mcHoldTgKpadMo {
@@ -846,7 +846,7 @@
             #binding-cells = <1>;
             bindings =
                 <&macro_tap>,
-                <&tog 4 &macro_param_1to1 &mo MACRO_PLACEHOLDER>;
+                <&tog 5 &macro_param_1to1 &mo MACRO_PLACEHOLDER>;
         };
 
         mcToLyrSkAllMods: mcToLyrSkAllMods {
@@ -950,7 +950,7 @@
             #binding-cells = <0>;
             bindings =
                 <&macro_tap>,
-                <&kp SLASH &kp N2 &kp N7 &kp SPACE &kp MINUS &kp SPACE &tog 4>;
+                <&kp SLASH &kp N2 &kp N7 &kp SPACE &kp MINUS &kp SPACE &tog 5>;
 
             label = "MCSLASHDATEDASH";
         };
@@ -994,7 +994,7 @@
             #binding-cells = <1>;
             bindings =
                 <&macro_tap>,
-                <&tog 4 &macro_param_1to1 &tog MACRO_PLACEHOLDER>;
+                <&tog 5 &macro_param_1to1 &tog MACRO_PLACEHOLDER>;
 
             label = "MCTAPTGKPADTG";
         };
@@ -1007,11 +1007,11 @@
 
         L_main {
             bindings = <
-&v00            &n01                  &n02                &n03               &n04               &n05   &htMoLyrTdToNvTgOfc 6 0                                                           &htMoLyrTdToNvTgOfc 6 0  &n08   &n09               &n10               &n11                &n12                &kp DEL
+&v00            &n01                  &n02                &n03               &n04               &n05   &htMoLyrTdToNvTgOfc 7 0                                                           &htMoLyrTdToNvTgOfc 7 0  &n08   &n09               &n10               &n11                &n12                &kp DEL
 &v14            &kp Q                 &kp W               &kp E              &kp R              &kp T  &none                                                                             &none                    &kp Y  &kp U              &kp I              &kp O               &kp P               &none
 &v28            &kp A                 &kp S               &kp D              &kp F              &kp G  &none                    &kp LEFT  &kp RIGHT      &kp DOWN             &kp UP     &none                    &kp H  &kp J              &kp K              &kp L               &v44                &none
-&kp Z           &mmCtrlSkZ            &kp X               &kp C              &kp V              &kp B                                     &tog 1         &tog 4                                                   &kp N  &kp M              &kp COMMA          &kp PERIOD          &sk RSHFT           &mo 6
-&htSkKpV60 5 0  &htSklKpV61 LSHIFT 0  &htSkKpV62 LCTRL 0  &htSkKpV63 LGUI 0  &htSkKpV64 LALT 0         &kp BSPC                 &kp TAB   &kp ESC        &mcToLyrSkAllMods 0  &kp ENTER  &kp SPACE                       &htSkKpV71 RALT 0  &htSkKpV72 RGUI 0  &htSkKpV73 RCTRL 0  &htSkKpV74 RSHFT 3  &mo 5
+&kp Z           &mmCtrlSkZ            &kp X               &kp C              &kp V              &kp B                                     &tog 1         &tog 5                                                   &kp N  &kp M              &kp COMMA          &kp PERIOD          &sk RSHFT           &mo 7
+&htSkKpV60 6 0  &htSklKpV61 LSHIFT 0  &htSkKpV62 LCTRL 0  &htSkKpV63 LGUI 0  &htSkKpV64 LALT 0         &kp BSPC                 &kp TAB   &kp ESC        &mcToLyrSkAllMods 0  &kp ENTER  &kp SPACE                       &htSkKpV71 RALT 0  &htSkKpV72 RGUI 0  &htSkKpV73 RCTRL 0  &htSkKpV74 RSHFT 3  &mo 6
             >;
         };
 
@@ -1030,28 +1030,38 @@
 &n00    &n01    &n02    &n03    &n04    &n05    &trans                                                                       &trans  &n08    &n09    &n10    &n11    &n12    &toOfcHtF2Del DEL F2
 &trans  &trans  &trans  &trans  &trans  &trans  &toOfcHtCxCc (RC(X)) RC(C)                                                   &trans  &trans  &trans  &trans  &trans  &trans  &tdToLyrBtSel_1_2
 &trans  &trans  &trans  &trans  &trans  &trans  &toOfcHtCxCc (ENTER) RC(V)  &trans  &trans      &trans               &trans  &trans  &trans  &trans  &trans  &trans  &trans  &tdToOfcShiftF
-&trans  &trans  &trans  &trans  &trans  &trans                                      &kp F2      &tog 4                               &trans  &trans  &trans  &trans  &trans  &mcToOfcKp PRINTSCREEN
+&trans  &trans  &trans  &trans  &trans  &trans                                      &kp F2      &tog 5                               &trans  &trans  &trans  &trans  &trans  &mcToOfcKp PRINTSCREEN
 &trans  &trans  &trans  &trans  &trans          &trans                      &trans  &trans      &tdToOfcTdAt_1_to_4  &trans  &trans          &trans  &trans  &trans  &trans  &trans
+            >;
+        };
+
+        Azeroth {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans  &trans                                      &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans                                      &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans                  &trans      &trans                  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans          &trans  &trans  &trans      &trans  &trans  &trans          &trans  &trans  &trans  &trans  &trans
             >;
         };
 
         lyr_caps {
             bindings = <
-&mcTgLyrKp 3 N0             &c01                 &c02                        &c03                       &c04                    &c05       &trans                                                                           &trans              &c08       &c09                       &c10                    &c11                         &c12                &capsTdLyrF2Del
-&mcTgLyrKp 3 HASH           &kp LS(Q)            &kp RS(W)                   &kp RS(E)                  &kp RS(R)               &kp RS(T)  &trans                                                                           &trans              &kp LS(Y)  &kp LS(U)                  &kp LS(I)               &kp LS(O)                    &kp LS(P)           &trans
-&mcTgLyrKp 3 DOUBLE_QUOTES  &kp RS(A)            &kp RS(S)                   &kp RS(D)                  &kp RS(F)               &kp RS(G)  &trans  &trans            &trans                &trans       &trans              &trans              &kp LS(H)  &kp LS(J)                  &kp LS(K)               &kp LS(L)                    &mcTgLyrKp 3 APOS   &trans
-&kp LS(Z)                   &mcTgLyrSk 3 LSHIFT  &kp RS(X)                   &kp RS(C)                  &kp RS(V)               &kp RS(B)                            &tog 3                &mcTgTg 3 4                                          &kp LS(N)  &kp LS(M)                  &mcTgLyrKp 3 COMMA      &mcTgLyrKp 3 DOT             &mcTgLyrSk 3 RSHFT  &trans
-&htMoTg 5 3                 &htSkTg LSHFT 3      &capsHtTgSkTgKp LCTRL PIPE  &capsHtTgSkTgKp LGUI AMPS  &capsHtSkKp LALT SLASH             &trans  &mcTgLyrKp 3 TAB  &mcTgLyrKp 3 ESC      &trans       &mcTgLyrKp 3 ENTER  &mcTgLyrKp 3 SPACE             &capsHtTgSkTgKp RALT PLUS  &capsHtSkKp RGUI MINUS  &capsHtTgSkTgKp LCTRL UNDER  &htSkTg RSHFT 3     &htMoTg 5 3
+&mcTgLyrKp 4 N0             &c01                 &c02                        &c03                       &c04                    &c05       &trans                                                                           &trans              &c08       &c09                       &c10                    &c11                         &c12                &capsTdLyrF2Del
+&mcTgLyrKp 4 HASH           &kp LS(Q)            &kp RS(W)                   &kp RS(E)                  &kp RS(R)               &kp RS(T)  &trans                                                                           &trans              &kp LS(Y)  &kp LS(U)                  &kp LS(I)               &kp LS(O)                    &kp LS(P)           &trans
+&mcTgLyrKp 4 DOUBLE_QUOTES  &kp RS(A)            &kp RS(S)                   &kp RS(D)                  &kp RS(F)               &kp RS(G)  &trans  &trans            &trans                &trans       &trans              &trans              &kp LS(H)  &kp LS(J)                  &kp LS(K)               &kp LS(L)                    &mcTgLyrKp 4 APOS   &trans
+&kp LS(Z)                   &mcTgLyrSk 4 LSHIFT  &kp RS(X)                   &kp RS(C)                  &kp RS(V)               &kp RS(B)                            &tog 4                &mcTgTg 4 5                                          &kp LS(N)  &kp LS(M)                  &mcTgLyrKp 4 COMMA      &mcTgLyrKp 4 DOT             &mcTgLyrSk 4 RSHFT  &trans
+&htMoTg 6 4                 &htSkTg LSHFT 4      &capsHtTgSkTgKp LCTRL PIPE  &capsHtTgSkTgKp LGUI AMPS  &capsHtSkKp LALT SLASH             &trans  &mcTgLyrKp 4 TAB  &mcTgLyrKp 4 ESC      &trans       &mcTgLyrKp 4 ENTER  &mcTgLyrKp 4 SPACE             &capsHtTgSkTgKp RALT PLUS  &capsHtSkKp RGUI MINUS  &capsHtTgSkTgKp LCTRL UNDER  &htSkTg RSHFT 4     &htMoTg 6 4
             >;
         };
 
         lyr_kpad {
             bindings = <
-&kp N0                      &mcTgLyrKp 4 N1       &kp EQUAL                &mcKpadSlashDate       &mcDateSlashEnd           &none                 &trans                                                                      &trans              &mcTgLyrKp 4 N6  &mcTgLyrMm09 4             &mcTgLyrMm10 4              &mcTgLyrMm112 4              &mcTgLyrKp 4 N0       &kpadTdLyrF2Del
-&mcTgLyrKp 4 HASH           &kp ASTRK             &kp N7                   &kp N8                 &kp N9                    &kpadTdDollarDotDate  &trans                                                                      &trans              &mcTgLyrKp 4 Y   &mcTgLyrKp 4 U             &mcTgLyrKp 4 I              &mcTgLyrKp 4 O               &mcTgLyrKp 4 P        &trans
-&mcTgLyrKp 4 DOUBLE_QUOTES  &kp PLUS              &kp N4                   &kp N5                 &kp N6                    &kpadTdDashSlashDate  &trans  &trans            &trans                &trans  &trans              &trans              &mcTgLyrKp 4 H   &mcTgLyrKp 4 J             &mcTgLyrKp 4 K              &mcTgLyrKp 4 L               &mcTgLyrKp 4 APOS     &trans
-&mcTgLyrSk 4 LSHFT          &mcTgLyrSk 4 LSHIFT   &kp N1                   &kp N2                 &kp N3                    &kpadTdSpc808                                   &tog 4                &tog 4                                          &mcTgLyrKp 4 N   &mcTgLyrKp 4 M             &mcTgLyrKp 4 COMMA          &mcTgLyrKp 4 DOT             &mcTgLyrSk 4 RSHFT    &trans
-&htMoTg 5 4                 &kpadHtSkTg LSHIFT 3  &kpadHtTgSkKp LCTRL DOT  &kpadHtTgSkKp LGUI N0  &kpadHtTgSkKp RALT SLASH                        &trans  &mcTgLyrKp 4 TAB  &mcTgLyrKp 4 ESC      &trans  &mcTgLyrKp 4 ENTER  &mcTgLyrKp 4 SPACE                   &kpadHtTgSkTgKp RALT PLUS  &kpadHtTgSkTgKp RGUI MINUS  &kpadHtTgSkTgKp RCTRL UNDER  &kpadHtSkTg RSHIFT 3  &htMoTg 5 4
+&kp N0                      &mcTgLyrKp 5 N1       &kp EQUAL                &mcKpadSlashDate       &mcDateSlashEnd           &none                 &trans                                                                      &trans              &mcTgLyrKp 5 N6  &mcTgLyrMm09 5             &mcTgLyrMm10 5              &mcTgLyrMm112 5              &mcTgLyrKp 5 N0       &kpadTdLyrF2Del
+&mcTgLyrKp 5 HASH           &kp ASTRK             &kp N7                   &kp N8                 &kp N9                    &kpadTdDollarDotDate  &trans                                                                      &trans              &mcTgLyrKp 5 Y   &mcTgLyrKp 5 U             &mcTgLyrKp 5 I              &mcTgLyrKp 5 O               &mcTgLyrKp 5 P        &trans
+&mcTgLyrKp 5 DOUBLE_QUOTES  &kp PLUS              &kp N4                   &kp N5                 &kp N6                    &kpadTdDashSlashDate  &trans  &trans            &trans                &trans  &trans              &trans              &mcTgLyrKp 5 H   &mcTgLyrKp 5 J             &mcTgLyrKp 5 K              &mcTgLyrKp 5 L               &mcTgLyrKp 5 APOS     &trans
+&mcTgLyrSk 5 LSHFT          &mcTgLyrSk 5 LSHIFT   &kp N1                   &kp N2                 &kp N3                    &kpadTdSpc808                                   &tog 5                &tog 5                                          &mcTgLyrKp 5 N   &mcTgLyrKp 5 M             &mcTgLyrKp 5 COMMA          &mcTgLyrKp 5 DOT             &mcTgLyrSk 5 RSHFT    &trans
+&htMoTg 6 5                 &kpadHtSkTg LSHIFT 4  &kpadHtTgSkKp LCTRL DOT  &kpadHtTgSkKp LGUI N0  &kpadHtTgSkKp RALT SLASH                        &trans  &mcTgLyrKp 5 TAB  &mcTgLyrKp 5 ESC      &trans  &mcTgLyrKp 5 ENTER  &mcTgLyrKp 5 SPACE                   &kpadHtTgSkTgKp RALT PLUS  &kpadHtTgSkTgKp RGUI MINUS  &kpadHtTgSkTgKp RCTRL UNDER  &kpadHtSkTg RSHIFT 4  &htMoTg 6 5
             >;
         };
 
@@ -1070,7 +1080,7 @@
 &bootloader   &trans        &trans        &kp LC(UP_ARROW)  &kp LS(LG(N4))  &kp LG(LS(N5))  &trans                                          &trans  &bl BL_TOG  &kp C_MUTE  &kp C_VOL_DN  &kp C_VOL_UP  &trans  &bootloader
 &trans        &trans        &trans        &trans            &trans          &trans          &trans                                          &trans  &trans      &trans      &trans        &trans        &trans  &trans
 &trans        &trans        &trans        &trans            &trans          &trans          &trans  &bt BT_CLR  &trans      &trans  &trans  &trans  &trans      &trans      &trans        &trans        &trans  &trans
-&trans        &trans        &trans        &trans            &trans          &trans                              &tog 6      &tog 6                  &trans      &trans      &trans        &trans        &trans  &trans
+&trans        &trans        &trans        &trans            &trans          &trans                              &tog 7      &tog 7                  &trans      &trans      &trans        &trans        &trans  &trans
 &out OUT_USB  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2      &bt BT_SEL 3                    &trans  &trans      &trans      &trans  &trans  &trans              &trans      &trans        &trans        &trans  &trans
             >;
         };
