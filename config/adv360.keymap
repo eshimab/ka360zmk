@@ -694,6 +694,22 @@
             #binding-cells = <0>;
             mods = <(MOD_RCTL)>;
         };
+
+        htMoLyrTdToAzTgOfc: htMoLyrTdToAzTgOfc {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            tapping-term-ms = <185>;
+            flavor = "tap-preferred";
+            bindings = <&mo>, <&tdToAzTgOfc>;
+        };
+
+        tdToAzTgOfc: tdToAzTgOfc {
+            compatible = "zmk,behavior-tap-dance";
+            #binding-cells = <0>;
+            bindings = <&to 0>, <&tog 3>;
+
+            tapping-term-ms = <300>;
+        };
     };
 
     conditional_layers { compatible = "zmk,conditional-layers"; };
@@ -1000,14 +1016,24 @@
         };
     };
 
-    combos { compatible = "zmk,combos"; };
+    combos {
+        compatible = "zmk,combos";
+
+        wcAutoRun {
+            bindings = <&kp KP_N8>;
+            key-positions = <31 32>;
+            require-prior-idle-ms = <0>;
+            layers = <3>;
+            timeout-ms = <150>;
+        };
+    };
 
     keymap {
         compatible = "zmk,keymap";
 
         L_main {
             bindings = <
-&v00            &n01                  &n02                &n03               &n04               &n05   &htMoLyrTdToNvTgOfc 7 0                                                           &htMoLyrTdToNvTgOfc 7 0  &n08   &n09               &n10               &n11                &n12                &kp DEL
+&v00            &n01                  &n02                &n03               &n04               &n05   &htMoLyrTdToAzTgOfc 7 0                                                           &htMoLyrTdToNvTgOfc 7 0  &n08   &n09               &n10               &n11                &n12                &kp DEL
 &v14            &kp Q                 &kp W               &kp E              &kp R              &kp T  &none                                                                             &none                    &kp Y  &kp U              &kp I              &kp O               &kp P               &none
 &v28            &kp A                 &kp S               &kp D              &kp F              &kp G  &none                    &kp LEFT  &kp RIGHT      &kp DOWN             &kp UP     &none                    &kp H  &kp J              &kp K              &kp L               &v44                &none
 &kp Z           &mmCtrlSkZ            &kp X               &kp C              &kp V              &kp B                                     &tog 1         &tog 5                                                   &kp N  &kp M              &kp COMMA          &kp PERIOD          &sk RSHFT           &mo 7
