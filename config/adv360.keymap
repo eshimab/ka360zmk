@@ -1021,7 +1021,7 @@
 
         wcAutoRun {
             bindings = <&kp KP_N8>;
-            key-positions = <31 32>;
+            key-positions = <31 30>;
             require-prior-idle-ms = <0>;
             layers = <3>;
             timeout-ms = <150>;
