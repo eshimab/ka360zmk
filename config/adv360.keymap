@@ -1038,23 +1038,13 @@
         mcAzHtD: mcAzHtD {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings =
-                <&macro_tap>,
-                <&kp KP_N9>,
-                <&macro_tap>,
-                <&kp D>,
-                <&macro_release>;
+            bindings = <&macro_tap>, <&kp KP_N9>, <&macro_tap>, <&kp D>;
         };
 
         mcAzHtS: mcAzHtS {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings =
-                <&macro_tap>,
-                <&kp KP_NUMBER_9>,
-                <&macro_tap>,
-                <&kp S>,
-                <&macro_release>;
+            bindings = <&macro_tap>, <&kp KP_NUMBER_9>, <&macro_tap>, <&kp S>;
 
             label = "MCAZHTS";
         };
