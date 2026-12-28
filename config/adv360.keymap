@@ -1039,7 +1039,7 @@
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings =
-                <&macro_press>,
+                <&macro_tap>,
                 <&kp KP_N9>,
                 <&macro_press>,
                 <&kp D>,
@@ -1051,7 +1051,7 @@
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings =
-                <&macro_press>,
+                <&macro_tap>,
                 <&kp KP_NUMBER_9>,
                 <&macro_press>,
                 <&kp S>,
