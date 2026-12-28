@@ -1041,7 +1041,7 @@
             bindings =
                 <&macro_tap>,
                 <&kp KP_N9>,
-                <&macro_press>,
+                <&macro_tap>,
                 <&kp D>,
                 <&macro_release>;
         };
@@ -1052,7 +1052,7 @@
             bindings =
                 <&macro_tap>,
                 <&kp KP_NUMBER_9>,
-                <&macro_press>,
+                <&macro_tap>,
                 <&kp S>,
                 <&macro_release>;
 
