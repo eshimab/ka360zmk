@@ -978,7 +978,7 @@
         mcKpadSlashDate: mcKpadSlashDate {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&macro_tap>, <&kp N1 &kp N2 &kp SLASH &kp N2>;
+            bindings = <&macro_tap>, <&kp N1 &kp N2 &kp SLASH &kp N3>;
         };
 
         mcDateDotEnd: mcKpadDotDate {
