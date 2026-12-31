@@ -734,14 +734,14 @@
         azTdS0: azTdS0 {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
-            tapping-term-ms = <155>;
+            tapping-term-ms = <225>;
             bindings = <&kp S>, <&kp KP_N0>;
         };
 
         azTdD0: azTdD0 {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
-            tapping-term-ms = <155>;
+            tapping-term-ms = <225>;
             bindings = <&kp D>, <&kp KP_N0>;
         };
 
